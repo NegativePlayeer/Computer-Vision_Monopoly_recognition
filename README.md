@@ -1,1 +1,1 @@
-# Computer-Vision_Monopoly_recognition
+# Monopoly game recognition
