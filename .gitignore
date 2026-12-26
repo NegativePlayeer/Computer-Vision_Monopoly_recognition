@@ -225,3 +225,5 @@ __marimo__/
 data/*.mp4
 data/*.mov
 sandbox/
+output/*
+!output/.gitkeep
