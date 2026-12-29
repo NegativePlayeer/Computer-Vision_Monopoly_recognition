@@ -12,7 +12,7 @@ Computer Vision Project 2 – recognizing the state of a Monopoly Millionaire ga
 
 ## Requirements
 
-Python 3.12
+Python 3.15
 
 ## Installation
 
