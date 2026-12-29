@@ -1,6 +1,6 @@
 # Monopoly game recognition
 
-![Python](https://img.shields.io/badge/Python-3.12-blue)
+![Python](https://img.shields.io/badge/Python-3.15-blue)
 ![OpenCV](https://img.shields.io/badge/OpenCV-contrib-green)
 
 Computer Vision Project 2 – recognizing the state of a Monopoly Millionaire game from video using classical image/video processing (OpenCV, no neural networks).
@@ -12,17 +12,17 @@ Computer Vision Project 2 – recognizing the state of a Monopoly Millionaire ga
 
 ## Requirements
 
-Python 3.12
+Python 3.15
 
 ## Installation
 
 ```bash
 # Windows
-py -3.12 -m venv .venv
+py -3.15 -m venv .venv
 .venv\Scripts\activate
 
 # Mac/Linux
-python3.12 -m venv .venv
+python3.15 -m venv .venv
 source .venv/bin/activate
 
 pip install -r requirements.txt
